@@ -1,4 +1,4 @@
-# 520.my.id — UI Prototype
+# 520.my.id
 
 Konsep: Romantic Editorial, logo 520♡, serif, Mandarin utama dan Indonesia.
 
