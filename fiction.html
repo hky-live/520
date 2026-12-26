@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="520♡ — 虚构故事 / Cerita Fiksi">
+<title>虚构故事 — 520♡</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-category="fiction">
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="520 home">520<span>♡</span></a>
+  <nav class="main-nav">
+    <a href="fiction.html" data-zh="虚构故事" data-id="Cerita Fiksi" class="nav-current">虚构故事</a>
+    <a href="real.html" data-zh="真实故事" data-id="Cerita Nyata" >真实故事</a>
+    <a href="documentary.html" data-zh="纪实故事" data-id="Dokumenter" >纪实故事</a>
+  </nav>
+  <div class="header-actions" aria-label="Display settings">
+    <div class="language-switch" role="group" aria-label="选择语言">
+      <button class="flag-button" id="langZh" type="button" aria-label="中文" title="中文">🇨🇳</button>
+      <button class="flag-button" id="langId" type="button" aria-label="Bahasa Indonesia" title="Bahasa Indonesia">🇮🇩</button>
+    </div>
+    <button class="icon-button" id="themeToggle" type="button" aria-label="切换主题" title="切换主题">
+      <svg class="theme-icon sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      <svg class="theme-icon moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"/></svg>
+    </button>
+  </div>
+</header>
+<main>
+  <section class="category-hero wrap">
+    <div class="category-hero-copy">
+      <a class="back-home" href="index.html" data-zh="← 返回故事首页" data-id="← Kembali ke beranda">← 返回故事首页</a>
+      <p class="eyebrow" data-zh="想象中的爱情" data-id="KISAH DARI IMAJINASI">想象中的爱情</p>
+      <h1 data-zh="虚构故事" data-id="Cerita Fiksi">虚构故事</h1>
+      <p class="category-intro" data-zh="在想象的世界里，遇见从未说出口的心事。" data-id="Di dunia imajinasi, kita menemukan perasaan yang mungkin tak pernah terucap.">在想象的世界里，遇见从未说出口的心事。</p>
+    </div>
+    <div class="category-hero-image"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1400&q=85" alt=""></div>
+  </section>
+  <section class="stories-section category-listing wrap">
+    <div class="section-heading"><div><p class="eyebrow" data-zh="故事档案" data-id="ARSIP CERITA">故事档案</p><h2 data-zh="慢慢读，慢慢记住。" data-id="Baca perlahan, kenang baik-baik。">慢慢读，慢慢记住。</h2><span class="result-count" id="resultCount"></span></div>
+      <div class="story-tools"><input id="categorySearch" type="search" placeholder="搜索故事"><select id="sortSelect" aria-label="排序故事"><option value="new" data-zh="最新发布" data-id="Terbaru">最新发布</option><option value="old" data-zh="最早发布" data-id="Terlama">最早发布</option></select></div>
+    </div>
+    <div class="story-grid" id="categoryStoryGrid"></div>
+    <div class="category-endnote" data-zh="每一个虚构的故事，都藏着真实的情感。" data-id="Setiap kisah fiksi menyimpan perasaan yang nyata.">每一个虚构的故事，都藏着真实的情感。</div>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="index.html">520<span>♡</span></a><p data-zh="每一个关于爱的故事，都值得被记住。" data-id="Setiap cerita tentang cinta, layak untuk dikenang。">每一个关于爱的故事，都值得被记住。</p><small>© 520.MY.ID</small></footer>
+<script src="js/stories-data.js"></script>
+<script src="js/category-page.js"></script>
+</body></html>
